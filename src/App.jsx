@@ -880,7 +880,7 @@ function ContactLinks() {
         <h2 className="reveal delay-1 mt-4 text-5xl sm:text-6xl font-normal tracking-[-0.04em]">I&apos;m all over the internet</h2>
         <div className="mt-12 grid grid-cols-1 sm:grid-cols-3 gap-5">
           {[
-            <SocialCard key="ig" name="Instagram" icon={<Instagram size={16} />} href="https://www.instagram.com/balaji._.t/" />,
+            <SocialCard key="ig" name="Instagram" icon={<Instagram size={16} />} href="https://www.instagram.com/balaji._.t?igsi=MWVtbm01b292NHF0bA==" />,
             <SocialCard key="bh" name="Behance" icon={<span className="text-xs font-bold">Bē</span>} href="https://www.behance.net/balajit13" />,
             <SocialCard key="gh" name="GitHub" icon={<span>GH</span>} href="https://github.com/BalajiT18" />,
             <SocialCard key="li" name="Linkedin" icon={<span>IN</span>} href="https://www.linkedin.com/in/balaji-t-892112343/" />,
@@ -1159,7 +1159,7 @@ function ContactPage() {
             <div className="flex items-center gap-6 mb-6">
               <img src={balajiImg} alt="Balaji T" className="w-[72px] h-[72px] rounded-full object-cover floating" />
               <div className="flex items-center gap-3">
-                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="w-8 h-8 rounded-full bg-gradient-to-tr from-[#f09433] via-[#e6683c] to-[#bc1888] text-white flex items-center justify-center hover:scale-110 transition-transform shadow-sm">
+                <a href="https://www.instagram.com/balaji._.t?igsi=MWVtbm01b292NHF0bA==" target="_blank" rel="noopener noreferrer" className="w-8 h-8 rounded-full bg-gradient-to-tr from-[#f09433] via-[#e6683c] to-[#bc1888] text-white flex items-center justify-center hover:scale-110 transition-transform shadow-sm">
                   <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
                 </a>
                 <a href="https://wa.me/918668157170?text=Hi%20Balaji,%20I'm%20reaching%20out%20from%20your%20portfolio%20website.%20I'm%20interested%20in%20discussing%20a%20project%20with%20you!" target="_blank" rel="noopener noreferrer" className="w-8 h-8 rounded-full bg-[#25D366] text-white flex items-center justify-center hover:scale-110 transition-transform shadow-sm">
