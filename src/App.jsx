@@ -928,7 +928,7 @@ function FinalCTA() {
               className="w-14 h-14 rounded-full object-cover ring-2 ring-white/10 shrink-0" />
             <div>
               <p className="font-semibold text-base">Balaji T</p>
-              <p className="text-[11px] uppercase tracking-wide text-white/40 leading-snug mt-0.5">UI / UX I GRAPHIC DESIGNER I<br />VIDEO EDITOR</p>
+              <p className="text-[11px] uppercase tracking-wide text-white/40 leading-snug mt-0.5">GRAPHIC DESIGNER I<br />VIDEO EDITOR</p>
             </div>
           </div>
           <p className="mt-10 text-xs text-white/35 uppercase tracking-wider font-medium">Contact me</p>
@@ -1015,7 +1015,7 @@ function Hero() {
           <div className="flex flex-col justify-center pt-2">
             <h2 className="text-xl font-bold tracking-tight text-[#111]">BALAJI T</h2>
             <p className="text-xs sm:text-[13px] font-semibold text-black/40 uppercase tracking-wider leading-tight mt-1 lg:mt-2">
-              UI/UX | GRAPHIC DESIGNER |<br className="hidden lg:inline" /> VIDEO EDITOR
+              GRAPHIC DESIGNER |<br className="hidden lg:inline" /> VIDEO EDITOR
             </p>
           </div>
         </div>
@@ -1279,7 +1279,7 @@ function ProjectSidebar() {
     <aside className="lg:sticky lg:top-24 self-start flex flex-col gap-8 h-max">
       <div className="reveal from-left">
         <p className="text-black/40 text-sm font-medium mb-3">Category</p>
-        <p className="text-[19px] font-medium leading-snug">Graphic Designing, Video Editing, And UI/UX Designing</p>
+        <p className="text-[19px] font-medium leading-snug">Graphic Designing And Video Editing</p>
       </div>
       <div className="reveal from-left delay-1 border-t border-black/10 pt-8">
         <p className="text-black/40 text-sm font-medium mb-3">Services</p>
